@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Palatino";
+  src: url("../fonts/palr45w.ttf") format("TrueType");
+}
+
+@layer base {
+  body, a {
+    cursor: url('../assets/cursor.cur'), auto;
+    color: #c0c5c0;
+  }
+  h1, p {
+    mix-blend-mode: difference;
+  }
+  .ui {
+    text-shadow:
+      6px 6px 0 #404040, 1px 1px 0 #202020, 7px 7px 0 #202020, 0px 0px 4px #fff;
+    font-family: "Palatino", serif;
+  }
+}
